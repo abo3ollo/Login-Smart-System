@@ -1,0 +1,96 @@
+
+// node list (html collection) => Array (array method )
+
+Array.from(document.getElementByClassName("test"))
+
+// other dom selectors
+
+document.title  // dynamic
+document.images
+document.links
+
+document.body
+
+// add event to selected element 
+
+ var btn = document.querySelector("botton")
+
+btn.addEventListener("click" , function(e){
+    sayHello()
+})
+
+function sayHello(){
+    log("")
+}
+
+////// img ex
+if
+contains ==> boolean 
+
+///
+var btns = document.querySelectorAll("botton")
+
+for (var i =0 ; i < btns.lenght; i++;){
+
+    btns[i].addEventListener("click" , function(){
+        if img .classlist.contains(ronded-circle){
+            img.classlist.remove(ronded)
+        }else{
+            img.classlist.add(ronded)
+        }
+    }) 
+}
+///
+addEventListener("click" , function(e){
+    e.screenX
+    e.target 
+})
+
+
+// with html and css // move by click
+css 
+position : absolute not relative 
+
+var img = document.querySelector("#id")
+document.addEventListener("click", function(e){
+    console.log(e.clientX);
+    console.log(e.clientY);
+
+    img.style.top = `${e.clientY}px`
+    img.style.top = `${e.clientX}px`
+    
+})
+
+//moving with mouse 
+var img = document.querySelector("#id")
+document.addEventListener("mousemove", function(e){
+    console.log(e.clientX);
+    console.log(e.clientY);
+
+    img.style.top = `${e.clientY}px`
+    img.style.top = `${e.clientX}px`
+    
+})
+body {
+    curser : none
+}
+
+// to avoid right click 
+ document.addEventListener("contextmenu", function(e){
+    e.preventDefault()
+ })
+
+// events in dom 
+// double click 
+document.addEventListener("dbclick" , function(e){})
+
+// hover = mouseenter + mouseleave
+document.addEventListener("mouseenter" ,function(e){
+    ele.style.backgroundColor = "teal"
+})
+document.addEventListener("mouseleave")
+
+// 
+document.addEventListener("input" ,function(e){
+    log(e.target)
+})
